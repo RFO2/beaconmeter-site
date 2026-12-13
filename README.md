@@ -1,6 +1,6 @@
 # BeaconMeter website
 
-Public support and privacy policy pages for the BeaconMeter iOS app, published by Ryan OToole.
+Public support and privacy policy pages for the BeaconMeter iOS app, published by Ryan O'Toole.
 
 - Support: https://rfo2.github.io/beaconmeter-site/
 - Privacy policy: https://rfo2.github.io/beaconmeter-site/privacy/
